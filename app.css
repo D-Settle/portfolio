@@ -1,0 +1,71 @@
+body {
+  background-color: #f5f5f5;
+}
+
+/* General Section Spacing */
+section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  scroll-margin-top: 80px;
+}
+
+/* Project Cards */
+.project-card {
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Non-carousel card images, such as the ImmiCan logo */
+.project-card .card-img-top {
+  height: 300px;
+  object-fit: contain;
+}
+
+/* Project Carousels */
+.project-card .carousel {
+  height: 300px;
+  overflow: hidden;
+}
+
+.project-card .carousel-inner,
+.project-card .carousel-item {
+  height: 100%;
+}
+
+/* Carousel Images AND Videos */
+.project-card .carousel-item img,
+.project-card .carousel-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* About Section */
+.about-photo {
+  width: 100%;
+  max-width: 400px;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+/* Contact Section */
+#contact {
+  margin-top: 40px;
+  border-top: 1px solid #d6d6d6;
+  padding-top: 50px;
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: white;
+  margin-top: 40px;
+}
